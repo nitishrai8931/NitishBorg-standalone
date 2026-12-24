@@ -1,3 +1,13 @@
+NitishBorg
+==========
+
+A personal distribution of `BorgBackup <https://github.com/borgbackup/borg>`_
+maintained by Nitish Rai. The original project and its contributors retain
+credit for their work. See the upstream license and contributor information below.
+
+This branch follows the upstream Borg 2 development code. Review the production
+backup warning below before using it.
+
 This is borg2!
 --------------
 
